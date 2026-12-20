@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "win-crash-mcp": {
+      "command": "C:/Python310/python.exe",
+      "args": [
+        "F:/smart_camera/trunk/smart_camera261218/tools/win_crash_mcp/server/mcp_server.py"
+      ]
+    }
+  }
+}
